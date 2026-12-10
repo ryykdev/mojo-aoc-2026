@@ -3,7 +3,10 @@
 Mojo is the systems language for the AI area. Let's give it a try!
 
 ## Progress
-- [ ] Day 1 
+- [x] Day 1 
+  - [x] part 1
+  - [x] part 2
+- [ ] Day 2 
   - [x] part 1
   - [ ] part 2
 
@@ -19,6 +22,7 @@ test
 ```bash
 pixi run mojo run test_day01.mojo
 ```
+
 run test with stdout working
 ```bash
 pixi run mojo run test_day01.mojo
