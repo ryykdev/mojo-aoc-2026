@@ -1,4 +1,4 @@
-# Advent of Code 2026 using Mojo🔥
+# Advent of Code 2026 using 🔥Mojo🔥
 
 Mojo is the systems language for the AI area. Let's give it a try!
 
@@ -23,11 +23,6 @@ pixi run mojo day01.mojo
 ```
 
 test
-```bash
-pixi run mojo run test_day01.mojo
-```
-
-run test with stdout working
 ```bash
 pixi run mojo run test_day01.mojo
 ```
